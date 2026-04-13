@@ -27,3 +27,10 @@ create table company (
 alter table person add column country varchar(2)
 --rollback ALTER TABLE person DROP COLUMN country;
 
+--changeset other.dev:3 labels:example-label context:example-context
+alter table person add column country varchar(2)
+--rollback ALTER TABLE person DROP COLUMN country;
+
+--changeset your.name:4 labels:example-label context:example-context
+alter table person add column email varchar(100)
+--rollback ALTER TABLE person DROP COLUMN email;
