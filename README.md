@@ -25,12 +25,15 @@
 ## 📦 Як запустити проєкт
 
 1.Клонувати репозиторій:
+
 git clone https://github.com/EgorAntonenko/Software-engineering-RGR.git
 
 2.Перейти в папку проєкту командою:
+
 cd project
 
 3.Перевірити з’єднання між базою даних і Liquibase командою
+
 liquibase status -- username=dbuser -- password=letmein -- changelog-file= changelog.sql
 
 
